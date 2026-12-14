@@ -219,3 +219,5 @@ __marimo__/
 .codex/
 .mcp.json
 .claude/
+
+.codegraph.toml
